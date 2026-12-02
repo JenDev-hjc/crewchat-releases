@@ -26,13 +26,13 @@
 
 ## 校验下载
 
-[下载 SHA256 校验文件](https://github.com/JenDev-hjc/crewchat-releases/releases/download/v0.1.4/SHA256SUMS.txt)。Mac 可在终端运行 `shasum -a 256 安装包文件名` 并与文件中的值比较。
+[下载 SHA256 校验文件](https://github.com/JenDev-hjc/crewchat-releases/releases/download/v0.1.4/PAIR-SHA256SUMS.txt)。Mac 可在终端运行 `shasum -a 256 安装包文件名` 并与文件中的值比较。
 
 本仓库只发布安装包、下载说明及校验信息。项目源码保存在私有仓库，不在此公开。
 
 ## 电脑 AI 工具
 
-通讯录 →「连接 AI 工具」可选择工具。Codex 已支持 Mac 项目执行，每个任务需要 Mac 原生确认；Claude Code、Gemini CLI 等选项目前仅可登记待测试信息，尚未接通执行。第一版 Codex 每任务新建独立会话，不接管已有桌面聊天。
+通讯录 →「连接 AI 工具」可选择工具。Codex 已支持 Mac 项目执行，每个任务需要 Mac 原生确认；Codex、Claude Code、Gemini CLI 已实现复制指令接入；真实账号和模型权限需要本机测试。第一版 Codex 每任务新建独立会话，不接管已有桌面聊天。
 
 ## 复制连接指令
 新版添加 Agent 支持生成十分钟有效的一次性指令，复制给电脑上的 Codex、Claude Code 或 Gemini CLI 执行后自动接入。需要 Mac、Node.js22和已登录CLI。每项任务先经本机弹窗批准；每任务独立会话。其他工具仍按实际适配状态显示。
